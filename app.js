@@ -38,7 +38,7 @@ const NOTEBOOK_RETURN_KEY = "simulador_icfes_saber11_notebook_return_v2";
 // Envío automático de informes por correo y registro en Google Sheets.
 // URL /exec oficial entregada por la AcadeMia Los Yoguis.
 // Esta versión usa un solo endpoint público para evitar intentos hacia implementaciones antiguas.
-const REPORT_EMAIL_ENDPOINT = "https://script.google.com/macros/s/AKfycbw46l-QqQYo7Ah_P9cA85D2a_4miFYf70FfUK304aEfRRrw-HU0ziPfBEpM_n3vWFta/exec";
+const REPORT_EMAIL_ENDPOINT = "https://script.google.com/macros/s/AKfycbw46l-QqQYo7Ah_P9cA85D2a_4miFYf70FfUK304aEfRRrw-HU0ziPfBEpM_n3vWFta/exe";
 const REPORT_EMAIL_ENDPOINT_DOMAIN = "";
 const REPORT_EMAIL_ENDPOINTS = [REPORT_EMAIL_ENDPOINT].filter(Boolean);
 const REPORT_REGISTRATION_ENDPOINTS = REPORT_EMAIL_ENDPOINTS;
